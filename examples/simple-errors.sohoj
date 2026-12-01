@@ -1,0 +1,9 @@
+btw Each statement demonstrates one error
+scene
+    dhori c = 5;
+    dhori c = 10;
+    t = c + 1;
+    post x;
+    dhori 5;
+    post 10 / 0;
+tata
